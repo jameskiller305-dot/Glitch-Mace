@@ -1,0 +1,81 @@
+# ---------------------------------------------------------------------------
+# Glitch Mace - configuration
+# ---------------------------------------------------------------------------
+
+# Optional: host GlitchMace-ResourcePack.zip somewhere and players get it on join.
+# (Or put the same url + sha1 in server.properties instead and leave this empty.)
+resource-pack:
+  url: ""
+  sha1: ""
+  force: false
+
+event:
+  warning-seconds: 45     # sky glitch + blue screen animation before the dimension opens
+  open-minutes: 30        # how long the Blue Screen dimension stays open
+  auto-pull: false        # true = everyone online is pulled in when it opens
+
+auto-event:
+  enabled: false
+  interval-minutes: 180
+  min-players: 1
+
+forge:
+  max-crafts: 0           # 0 = unlimited Glitch Maces, 1 = only one ever
+  restore-block: CRAFTING_TABLE   # what /glitchmace forge remove puts back
+
+altars:
+  uses-per-event: 1       # each fragment altar can be used this many times per event (0 = unlimited)
+  fragment:
+    1:
+      name: "Null Altar"
+      requirements: ["NETHER_STAR:1", "NETHERITE_INGOT:2"]
+    2:
+      name: "Overflow Altar"
+      requirements: ["HEAVY_CORE:1", "ENCHANTED_GOLDEN_APPLE:1"]
+    3:
+      name: "Segfault Altar"
+      requirements: ["ELYTRA:1", "TOTEM_OF_UNDYING:1"]
+    4:
+      name: "Stack Altar"
+      requirements: ["NETHERITE_UPGRADE_SMITHING_TEMPLATE:2", "ECHO_SHARD:8"]
+    5:
+      name: "Leak Altar"
+      requirements: ["OMINOUS_TRIAL_KEY:2", "WITHER_SKELETON_SKULL:2"]
+    6:
+      name: "Kernel Altar"
+      requirements: ["BEACON:1", "DRAGON_HEAD:1"]
+    7:
+      name: "Deadlock Altar"
+      requirements: ["NETHERITE_BLOCK:1", "RECOVERY_COMPASS:1"]
+    8:
+      name: "Fatal Altar"
+      requirements: ["NETHER_STAR:1", "TOTEM_OF_UNDYING:2", "ENCHANTED_GOLDEN_APPLE:2"]
+
+mace:
+  system-error:
+    chance: 0.18          # chance per hit (Mode 1 passive)
+  missing-texture:
+    ticks: 100            # invisibility + hidden gear duration (Mode 2 passive)
+  reality-break:
+    cooldown: 12
+    radius: 6.5
+    damage: 8
+  corrupted-impact:
+    cooldown: 18
+    radius: 5.5
+    damage: 14
+  lag-spike:
+    cooldown: 14
+    radius: 7
+    seconds: 8
+  world-corruption:
+    cooldown: 22
+    radius: 10
+    seconds: 10
+    damage: 2             # per second
+  ultimate:
+    charge-needed: 100
+    charge-per-hit: 8
+    cooldown: 30
+    radius: 12
+    damage: 12
