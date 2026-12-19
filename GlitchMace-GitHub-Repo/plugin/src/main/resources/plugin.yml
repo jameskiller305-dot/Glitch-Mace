@@ -1,7 +1,7 @@
 name: GlitchMace
 main: dev.glitchmace.GlitchMacePlugin
 version: 1.0.0
-api-version: '1.21.11'
+api-version: '26.3'
 description: The Glitch Mace, the Blue Screen event and dimension, Glitched Fragments and the Glitch Altar.
 commands:
   glitchmace:
