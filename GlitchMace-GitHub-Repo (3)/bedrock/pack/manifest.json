@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Glitch Mace (Bedrock)",
+    "description": "\u00a79Glitch Mace \u00a78| \u00a75The Last of the Final Glitch",
+    "uuid": "6f1d2a3c-8b4e-4c57-9a10-3d5e7b9c1a01",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "b2c4e6a8-1d3f-4a5b-8c7d-9e0f1a2b3c02",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}
